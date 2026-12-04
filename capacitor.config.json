@@ -1,0 +1,6 @@
+{
+  "appId": "ir.classino.app",
+  "appName": "کلاسینو",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}

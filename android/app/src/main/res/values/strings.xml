@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">کلاسینو</string>
+    <string name="title_activity_main">کلاسینو</string>
+    <string name="package_name">ir.classino.app</string>
+    <string name="custom_url_scheme">ir.classino.app</string>
+</resources>
